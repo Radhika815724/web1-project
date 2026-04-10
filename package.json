@@ -1,0 +1,25 @@
+{
+  "name": "web1-backend",
+  "version": "1.0.0",
+  "description": "Backend server for the modern landing page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "express-session": "^1.19.0",
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^6.10.1",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
